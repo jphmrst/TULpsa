@@ -224,6 +224,16 @@ object PsaShortTermSpots extends SpotBank("psa-short", PsaScheduling) {
   )
    */
 
+  Event("GardenAndFarmFest2026",
+    str("The New Orleans Garden and Farm Festival will feature over fifty community gardens and urban farms across the city and in your neighborhood, hosting gardening workshops, kids activities, grocery giveaways, live music, and more.  The festival will be")
+      + blank("when.")
+      + moreWebAnnounce(
+        "A list of participating sites, the Growers Trail interactive map, and schedule of events are",
+        "N O garden and farm festival dot O R G"),
+    "2026-11-21",
+    spotsSourceContacts = Seq("Amy Amos <info@nogardenandfarmfestival.org>")
+  )
+
   Event("AjaYardBenefitSept2026",
     str("One Hundred Thousand Poets for Change will present a reading to commemorate victims of ICE, and a benefit for immigrant families.  The event will be")
       + blank("when")
