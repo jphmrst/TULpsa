@@ -10,6 +10,7 @@ import org.maraist.structext.{
   StructText, ProsodyRate, PauseWeight, SpeakAs, fromString}
 import org.maraist.structext.StructText.*
 
+val fm: StructText = sc("fm")
 val am: StructText = sc("am")
 val pm: StructText = sc("pm")
 val period: StructText = str(".")

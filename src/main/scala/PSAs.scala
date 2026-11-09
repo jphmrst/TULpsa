@@ -214,15 +214,28 @@ object PsaShortTermSpots extends SpotBank("psa-short", PsaScheduling) {
   /*
   Event("TITLE",
     str("") > comma
-      + blank("when") > period
+      + blank("when.")
       + str("")
       + online("")
       + str("")
-      + online("") > period,
+      + online("") > period
+      + moreWebPhoneAnnounce(
+          "Information about supporting IPNO is",
+          "I P hyphen N O dot O R G",
+          "504/943-1902"),
     "2026-09-19",
     spotsSourceContacts = Seq("")
   )
    */
+
+  Event("NeutralGroundAcademyNov2026",
+    str("The Neutral Ground Academy, an initiative of the Neutral Ground Coffee House, is a series of open, community-centered classes created to cultivate the next generation of New Orleans culture bearers. Registration is now open for classes in percussion and voice starting")
+      + blank("when.")
+      + str("More classes will be announced in the coming weeks.")
+      + moreWeb("neutral ground coffee house dot O R G slash neutral ground academy"),
+    "2026-11-24",
+    spotsSourceContacts = Seq("Ashley Beach <ashley@neutralgroundcoffeehouse.org>")
+  )
 
   Event("GardenAndFarmFest2026",
     str("The New Orleans Garden and Farm Festival will feature over fifty community gardens and urban farms across the city and in your neighborhood, hosting gardening workshops, kids activities, grocery giveaways, live music, and more.  The festival will be")
