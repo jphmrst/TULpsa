@@ -456,11 +456,24 @@ object PromoLongTermSpots extends SpotBank("promo-long", PromoScheduling) {
   )
 
   Show(
+    "PaperDolls2026b",
+    StandardPromo,
+    str("Are you low on Vitamin-Twee? You’re in luck! Introducing Paper Dolls Radio, WTUL's very own Twee show. Hosted by DJ Stripey and DJ Possum Drop, Papers Dolls Radio explores the world of jangly guitars, saccharine lyrics, and DIY pop spirit, digging into the punk roots of the Twee movement and the outer reaches of its legacy today. You can tune in Tuesday nights from 10")
+      > pm
+      + str("to midnight")
+      + str("right here on WTUL New Orleans 91.5") > fm > period,
+    start = "2026-12-18",
+    end = None,
+    alert = "2027-05-28",
+    occludes = Set(MonDinner, MonAfternoon, MonNight)
+  )
+
+  Show(
     "JoystickJukebox2026",
     StandardPromo,
     str("Joystick Jukebox is WTUL's video game music specialty show. Recharge your soul with an abundance of beeps and bops written for consoles, handhelds, PCs --- you name it! For gamers and non-gamers alike, anyone can find something to bob their head to on Joystick Jukebox, every other Friday night from 8-10pm."),
     start = "2026-04-01",
-    end = None,
+    end = Some("2026-12-17"),
     alert = "2026-05-14",
     occludes = Set(FriDinner, FriAfternoon, FriNight)
   )
